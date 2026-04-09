@@ -13,6 +13,7 @@ import { CmsModule } from './cms/cms.module';
 import { GoGreenModule } from './go-green/go-green.module';
 import { HealthRecordsModule } from './health-records/health-records.module';
 import { GrowthChartModule } from './growth-chart/growth-chart.module';
+import { VaccineEngineModule } from './vaccine-engine/vaccine-engine.module';
 
 @Module({
   imports: [
@@ -40,6 +41,7 @@ import { GrowthChartModule } from './growth-chart/growth-chart.module';
     GoGreenModule,
     HealthRecordsModule,
     GrowthChartModule,
+    VaccineEngineModule,
   ],
 })
 export class AppModule {}

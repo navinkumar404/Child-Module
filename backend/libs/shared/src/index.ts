@@ -6,6 +6,7 @@ export * from './dto/auth.dto';
 export * from './dto/dashboard.dto';
 export * from './dto/reminder.dto';
 export * from './dto/channel-partner.dto';
+export * from './dto/vaccine-engine.dto';
 export * from './interfaces/child-registration.interface';
 export * from './enums/age-group.enum';
 export * from './enums/indian-state.enum';
